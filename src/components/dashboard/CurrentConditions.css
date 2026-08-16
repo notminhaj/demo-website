@@ -1,0 +1,59 @@
+/* Current conditions hero card — spec §3.3 */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-7);
+  border-radius: var(--radius-card);
+  background: linear-gradient(135deg, var(--color-hero-from), var(--color-hero-to));
+  color: var(--color-on-hero);
+}
+
+.hero__left {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.hero__location {
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 600;
+}
+
+.hero__date {
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  color: var(--color-on-hero-muted);
+}
+
+.hero__temp {
+  font-size: 36px;
+  line-height: 40px;
+  font-weight: 700;
+}
+
+.hero__condition {
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.hero__right {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.hero__glyph {
+  font-size: 64px;
+  line-height: 1;
+}
+
+.hero__feels-like {
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  color: var(--color-on-hero-muted);
+}

@@ -1,0 +1,53 @@
+/* Five-day forecast row — spec §3.6 */
+.forecast-row__grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: var(--space-4);
+}
+
+.forecast-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: var(--space-2);
+  padding: var(--space-5);
+}
+
+.forecast-card__day {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.forecast-card__glyph {
+  font-size: 32px;
+  line-height: 1;
+}
+
+.forecast-card__high {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.forecast-card__low {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.forecast-card__precip {
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  color: var(--color-primary);
+}
+
+@media (max-width: 719px) {
+  .forecast-row__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

@@ -1,0 +1,50 @@
+/* Header — spec §3.1 */
+.header {
+  height: 64px;
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header__inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header__logo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.header__logo-glyph {
+  color: var(--color-accent);
+  font-size: 24px;
+}
+
+.header__nav {
+  display: flex;
+  gap: var(--space-6);
+  list-style: none;
+  padding: 0;
+}
+
+.header__link {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.header__link:hover,
+.header__link--active {
+  color: var(--color-primary);
+}

@@ -1,0 +1,146 @@
+.about-page {
+  padding: var(--space-7) 0;
+}
+
+.about-page__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.about-page__title {
+  margin: 0 0 var(--space-4);
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.about-page__lead {
+  margin: 0;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  color: var(--color-text);
+}
+
+.about-page__heading {
+  margin: 0 0 var(--space-4);
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.about-page__cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-4);
+}
+
+.about-page__cards--team {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.about-page__card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  box-shadow:
+    0 1px 3px rgba(15, 23, 42, 0.08),
+    0 4px 12px rgba(15, 23, 42, 0.05);
+  padding: var(--space-6);
+}
+
+.about-page__card-title {
+  margin: 0 0 var(--space-2);
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.about-page__card-body {
+  margin: 0;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  color: var(--color-text-secondary);
+}
+
+.about-page__team-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-2);
+}
+
+.about-page__avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.about-page__team-name {
+  margin: 0;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.about-page__team-role {
+  margin: 0;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+
+.about-page__faq {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.about-page__faq-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.about-page__faq-item + .about-page__faq-item {
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-border);
+}
+
+.about-page__faq-question {
+  margin: 0;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.about-page__faq-answer {
+  margin: 0;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  color: var(--color-text-secondary);
+}
+
+@media (max-width: 719px) {
+  .about-page__cards,
+  .about-page__cards--team {
+    grid-template-columns: 1fr;
+  }
+}
